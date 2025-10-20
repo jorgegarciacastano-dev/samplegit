@@ -8,6 +8,8 @@ public class SamplegitApplication {
 
 	public static void main(String[] args) {
 		SpringApplication.run(SamplegitApplication.class, args);
+
+		long var1;
 	}
 
 }
