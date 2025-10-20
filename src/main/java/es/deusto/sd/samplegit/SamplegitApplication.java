@@ -1,0 +1,13 @@
+package es.deusto.sd.samplegit;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class SamplegitApplication {
+
+	public static void main(String[] args) {
+		SpringApplication.run(SamplegitApplication.class, args);
+	}
+
+}
