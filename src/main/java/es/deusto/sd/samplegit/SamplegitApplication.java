@@ -12,6 +12,7 @@ public class SamplegitApplication {
 		long var1;
 		long var2;
 		long var3;
+		long var4;
 	}
 
 }
