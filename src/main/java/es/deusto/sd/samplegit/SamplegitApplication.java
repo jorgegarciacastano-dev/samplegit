@@ -10,6 +10,7 @@ public class SamplegitApplication {
 		SpringApplication.run(SamplegitApplication.class, args);
 
 		long var1;
+		long var2;
 	}
 
 }
